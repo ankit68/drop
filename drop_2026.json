@@ -1,10 +1,28 @@
 [
      {
       "author":"Ankit Anand",
+      "url":"https://i.ibb.co/mV9JLbd7/papr27.jpg",
+      "downloadable":false,
+      "featuredTitle":"Wall of the Day",
+      "name":"Orbital Drift"
+   },
+     {
+      "author":"Ankit Anand",
+      "url":"https://i.ibb.co/d0Y0tHVY/papr26.jpg",
+      "downloadable":false,
+      "name":"Void Glider"
+   },
+     {
+      "author":"Ankit Anand",
+      "url":"https://i.ibb.co/DHF5jCLK/papr174.jpg",
+      "downloadable":false,
+      "name":"Crimson Tide"
+   },
+     {
+      "author":"Ankit Anand",
       "url":"https://i.ibb.co/ZsxVRWk/papr171.jpg",
       "downloadable":false,
       "name":"Seaborn",
-      "featuredTitle":"Wall of the Day",
      "featured":true
    },
      {
